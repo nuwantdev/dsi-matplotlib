@@ -1,5 +1,6 @@
 # ======================================================================
 # Matplotlib - Plot Colors & Styles
+# Official Ref: https://matplotlib.org/stable/gallery/color/named_colors.html
 # ======================================================================
 
 import matplotlib.pyplot as plt
